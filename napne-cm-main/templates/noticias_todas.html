@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="static/fontawesome/css/all.min.css">
+    <link type="text/css" rel="stylesheet" href="https://cdn.rybena.com.br/dom/font/Dislexia/Dislexia.css">
+    <title>Todas As Notícias </title>
+</head>
+<body>
+    <header class="barraNav">
+        <div class="imgs">
+            <div class="napnelogo">
+                <img src="static/img/napneColor.png" alt="Logo do NAPNE">
+            </div>
+            <div class="retangulonapne">
+                <img src="static/img/napneIFLeftColor.png" alt="Sigla do NAPNE acompanhando do significado">
+            </div>
+            <div class="logoIf">
+                <img src="static/img/ifLeftColor.png" alt="Logo do IFRN">
+            </div>
+        </div>
+        <nav class="links">
+            <div class="link"><a href="">O NAPNE</a></div>
+            <div class="link"><a href="">Equipe</a></div>
+            <div class="link"><a href="/noticias_todas">Notícias</a></div>
+            <div class="link"><a href="">Perguntas Frequentes</a></div>
+            <div class="link"><a href="">contato</a></div>
+            <button class="bVerde"><a href="">eNAPNE</a></button>
+        </nav>
+    </header>
+    <main class="Noticias">
+        <h1>Notícias</h1>
+        <div class="container_noticias_todas">
+            {% if tododicionario | length == 0 %}
+                <h1>Não tem nenhuma noticia cadastrada</h1>
+            {% else %}
+                {% for linha in tododicionario %}
+                    {% if linha['link_externo'] is not none and linha['link_externo'] == ""  %}
+                        <div class="noticias_todas" >
+                            <div class="elementosnot" class="linha_separacao">
+                                <h3>{{ linha['titulo'] }}</h3>
+                                <p>{{ linha['descricao'] }}</p>
+                                <h4>{{ linha['data_hora_criacao'] }}</h4>
+                            </div>
+                            <img class="img_noticias" src="{{ linha['imagem'] }}">
+                        </div>
+                    {% else %}
+                        <div class="noticias_todas">
+                           <div class="elementosnot" class="linha_separacao">
+                                <h3>{{ linha['titulo'] }}</h3>
+                                <p>{{ linha['descricao'] }}</p>
+                                <h4> {{ linha['data_hora_criacao'] }}</h4>
+                            </div>
+                            <img class="img_noticias" src="{{ linha['imagem'] }}" alt="">
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
+        </div>
+    </main>
+    
+    <div class="menu-acessibilidade">
+        <div vw class="enabled">
+            <div vw-access-button class="active"></div>
+            <div vw-plugin-wrapper>
+              <div class="vw-plugin-top-wrapper"></div>
+            </div>
+            <button class="botao-acessibilidade"><i class="fa-solid fa-eye-low-vision"></i></button>
+        </div>
+        <div class="painel-acessibilidade">
+          <div class="opcoes">
+            <h2 class="dislexia-font">+ Acessibilidade</h2>
+            <button onclick="destacarLinks()"><div class="icone-h1">http://</div>Links (Destaque)</button>
+            <button onclick="destacarTitulos()"><div class="icone-h1">H1</div> Títulos (Destaque)</button>
+            <button onclick="DislexiaFont()"><i class="fas fa-font"></i>Dislexia</button>
+            <button class="contrastebutton" id="contrastebutton"><i class="far fa-sun"></i>Contraste</button>
+            <button id="zoom-text"><i class="fas fa-search-plus"></i>Ampliar Texto</button>
+          </div>
+        </div>
+    </div>
+        
+    <div class="modal-container" id="modalContainer">
+        <div class="modal">
+            <h1>Equipe de <br>desenvolvimento</br></h1>
+            <div class="buttonEstilo">
+                <button class="buttonFechar" id="buttonFechar"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="quadro-container">
+                <div class="quadro">
+                    <h3>Eduarda Andrade</h3>
+                    <p>Frontend</p>
+                    <div class="links">
+                        <a href="https://github.com/username" target="_blank" class="icon-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="mailto:email@example.com" class="icon-link">
+                            <i class="fas fa-envelope"></i> E-mail
+                        </a>
+                    </div>
+                </div>
+                <div class="quadro">
+                    <h3>Giovanna Moura</h3>
+                    <p>Frontend</p>
+                    <div class="links">
+                        <a href="https://github.com/username" target="_blank" class="icon-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="mailto:email@example.com" class="icon-link">
+                            <i class="fas fa-envelope"></i> E-mail
+                        </a>
+                    </div>
+                </div>
+                <div class="quadro">
+                    <h3>Jackson Freitas</h3>
+                    <p>Backend</p>
+                    <div class="links">
+                        <a href="https://github.com/username" target="_blank" class="icon-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="mailto:email@example.com" class="icon-link">
+                            <i class="fas fa-envelope"></i> E-mail
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <img src="static/img/ifLeftWhite.png" alt="Logo IFRN" class="logo" />
+        <img src="static/img/napneIFLeftWhite.png" alt="NAPNE - Núcleo de Atendimento às Pessoas com Necessidades Específicas" class="napne-logo" />
+        <div class="footer-social">
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+          </div>
+      </div>
+      <div class="footer-right">
+        <h1>napne-cm</h1>
+        <nav>
+          <ul>
+            <li><a href="#">O NAPNE</a></li>
+            <li><a href="#">Equipe</a></li>
+            <li><a href="#">Notícias</a></li>
+            <li><a href="#">Perguntas Frequentes</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </nav>
+        <a href="#" id="abrirModal"  class="dev-link">Equipe de Desenvolvimento</a>
+      </div>
+    </div>
+  </footer> 
+  
+  <script src="static/java.js" defer></script> 
+  
+  <script src="static/libras.js"></script> 
+  
+  <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+</html>

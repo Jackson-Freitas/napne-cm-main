@@ -1,0 +1,11 @@
+.container_cards{
+    display: flex;
+    flex-wrap : wrap;
+    gap:16px;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    background-color:aliceblue;
+}

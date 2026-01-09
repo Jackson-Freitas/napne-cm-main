@@ -1,0 +1,2 @@
+Quando exportar o banco, antes deve fazer "use napne;" na linha de comando do workbench pra ter acesso as tabelas e dados nela,pois
+o use não está sendo considerado no arquivo "codigo_bd.sql".

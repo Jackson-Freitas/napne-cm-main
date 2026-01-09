@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet" />
+    <title>quill editor teste</title>
+</head>
+<body>
+    <div id="quill_editor">
+    <!--<p>Notícias do NAPNE-CM</p>--> <!--Quando tirar do comentário,exibe esse texto no editor e apaga o placeholder que definimos-->
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+    <!--PARAMOS EM AULA 3 9:11-->
+    <script>
+        var ferramentas = [
+            ['bold', 'italic', 'underline', 'strike', {'script':'super'}, {'script':'sub'}, 'clean'],
+            [{'color':[]}, {'background':[]}],
+            [{'align':[]}],
+            [{'list':'ordered'}, {'list':'bullet'}, {'indent':'+1'}, {'indent':'-1'}],
+            ['link', 'image', 'video', 'code', {'direction':'rtl'}]
+        ]
+        var quill_editor = new Quill("#quill_editor", {
+            theme:"snow",
+            placeholder:"Redija a sua notícia aqui",
+            modules: {
+                toolbar: ferramentas,
+                handlers: {
+                    image:  function() {
+                        alert('Oi');
+                    }
+                }
+            }
+        })
+
+       
+    </script>
+</body>
+</html>

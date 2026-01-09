@@ -1,0 +1,145 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}  
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}  
+.container {
+    width: 80%;
+    height: 90vh;
+    display: flex;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.212);
+    background-color: #3E8C3A;
+}  
+.form-image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 1rem;
+}  
+.form-image img {
+    width: 31rem;
+}  
+.form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #97C03D;
+    padding: 3rem;
+    margin: auto; 
+}  
+.form-header {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%; 
+    padding: 0 1rem; 
+}  
+.form-header h1 {
+    padding-top: 25px;
+    margin-bottom: 10px; 
+    text-align: center;
+    color: white;
+}  
+.form-header h1::after {
+    content: '';
+    display: block;
+    width: 5rem;
+    height: 5px;
+    background-color: #97C03D;
+    margin: 5px;
+    position: absolute;
+}  
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    width: 100%; 
+    gap: 1rem; 
+}  
+.input-box {
+    display: flex;
+    flex-direction: column;
+    width: 90%; 
+    padding: 0 1rem; 
+}
+input:focus {
+    outline: none; 
+}
+.input-box input {
+    width: 100%; 
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 0px; 
+    font-size: 0.8rem;
+    box-sizing: border-box; 
+    height: 50px;
+}  
+.input-box input:hover {
+    background-color: #97C03D;
+}  
+.input-box label {
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+.continue-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;  
+}  
+.continue-button input {
+    padding: 10px;
+    border: none;
+    background-color: #97C03D;
+    margin-top: 10px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 1.2rem;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    width: 40%;
+}
+.continue-button button:hover {
+    background-color: #218838;
+}  
+.continue-button button{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 20;
+    color: white;
+}
+/* Ocultando o input padrão */
+input[type="file"] {
+    background-color: white;
+}
+input[type="file"]::file-selector-button {
+    background-color:  #97C03D; 
+    color: white; 
+    border: none;
+    border-radius: 0px; 
+    cursor: pointer; 
+    height: 30px;
+    font-weight: 600; 
+    font-family: sans-serif; 
+}
+  

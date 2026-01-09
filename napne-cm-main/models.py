@@ -1,0 +1,6 @@
+
+###
+# Noticias
+###
+class Noticia:
+    pass
