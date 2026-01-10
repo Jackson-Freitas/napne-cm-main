@@ -38,16 +38,21 @@ No GitHub Desktop...
 No VSCode...
 
 4. Abrir a pasta do repositório local
-5. Abrir arquivo **napne.conf.example** salvar como **napne.conf**. Em **napne.conf** alterar usuário e senha do banco de dados local.<br>
-(Atenção, não alterar arquivo **napne.conf.example**) 
+5. Abrir arquivo **app.py** e colocar seu user,password e host 
 
 No MySQL Workbench...
 
-6. Restaurar banco **napne** (de bd/napne.sql)
+6. Restaurar banco **napne** (em banco_dados/backup_napne.sql)
 ```
+- Crie um Schema chamado napne 
 - Database/Connect to Database
 - Server/Data Import
 - Marcar a opção Import from Self-Contained File
+- Escolha o caminho que leva ao arquivo backup_napne.sql(está dentro da pasta banco_dados)
+- Em Default Target Schema marque o schema criado anteriormente
+- Inicie a importação
+- Digite 'use napne' na linha de código do MySQL Workbench
+
 ```
 
 No terminal do VSCode...<br>
@@ -59,7 +64,7 @@ python3 -m venv .
 ```
 8. Ativar ambiente virtual
 ```
-Scripts/activate.bat (cmd windows)
+Scripts\activate.bat (cmd windows)
 
 source .venv/bin/active (linux)
 ```
@@ -68,17 +73,13 @@ source .venv/bin/active (linux)
 pip install -r requirements.txt
 ```
 
-### No momento do desenvolvimento:
+### No momento do utilizar a aplicação:
 No terminal do VSCode...
 
 10. Executar o Flask
 ```
 flask run
 ```
-
-No repositório local...
-
-11. Realizar tarefas que devem ser desenvolvidas
 
 ### Após desenvolver:
 
@@ -87,15 +88,6 @@ No terminal do VSCode...
 12. Se houver instalação de novos pacotes através do PIP, executar
 ```
 pip freeze > requirements.txt
-```
-
-No MySQL Workbench...
-
-13. Realizar backup do banco **napne** (em backup_napne.sql)
-```
-- Database/Connect to Database
-- Server/Data Export
-- Marcar a opção Export from Self-Contained File
 ```
 
 ## Contribuições e Créditos

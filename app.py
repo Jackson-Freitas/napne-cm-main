@@ -12,7 +12,7 @@ def ConexaoBD():
     cnx=mysql.connector.connect(user="",
                                 password="",
                                 host="",
-                                database="")
+                                database="napne")
     return cnx
 
 @app.route("/")
