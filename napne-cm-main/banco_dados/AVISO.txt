@@ -1,2 +1,2 @@
-Quando exportar o banco, antes deve fazer "use napne;" na linha de comando do workbench pra ter acesso as tabelas e dados nela,pois
+Antes de exporta o banco crie um schema chamado napne.Quando exportar o banco,selecione Import from Self-Contained File,escolha o arquivo backup_napne.sql(dentro da pasta banco de dados) e em Em Default Target Schema marque o schema criado anteriormente.Coloque "use napne;" na linha de comando do workbench pra ter acesso as tabelas e dados do backup_napne.sql,pois
 o use não está sendo considerado no arquivo "codigo_bd.sql".
