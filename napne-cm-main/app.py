@@ -9,10 +9,10 @@ app = Flask(__name__)
 
 def ConexaoBD():
 
-    cnx=mysql.connector.connect(user="root",
-                                password="Lusca.2612005",
-                                host="localhost",
-                                database="napne")
+    cnx=mysql.connector.connect(user="",
+                                password="",
+                                host="",
+                                database="")
     return cnx
 
 @app.route("/")
