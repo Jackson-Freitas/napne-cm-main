@@ -55,17 +55,17 @@ No terminal do VSCode...<br>
 
 7. Criar ambiente virtual **.venv** no diretório raiz do repositório
 ```
-python3 -m venv .venv
+python3 -m venv .
 ```
 8. Ativar ambiente virtual
 ```
-.venv/Scripts/activate.bat (cmd windows)
+Scripts/activate.bat (cmd windows)
 
 source .venv/bin/active (linux)
 ```
 9. Atualizar pacotes necessários para o projeto
 ```
-pip3 install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### No momento do desenvolvimento:
@@ -91,7 +91,7 @@ pip freeze > requirements.txt
 
 No MySQL Workbench...
 
-13. Realizar backup do banco **napne** (para bd/napne.sql)
+13. Realizar backup do banco **napne** (em backup_napne.sql)
 ```
 - Database/Connect to Database
 - Server/Data Export

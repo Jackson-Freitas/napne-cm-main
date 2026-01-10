@@ -179,3 +179,14 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Created by venv; see https://docs.python.org/3/library/venv.html
+__pycache__/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+.DS_Store
+.venv
+
